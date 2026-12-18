@@ -1,0 +1,6 @@
+laravel/vendor/
+laravel/node_modules/
+laravel/.env
+python-service/.venv/
+python-service/models/*.joblib
+python-service/data/*.csv
